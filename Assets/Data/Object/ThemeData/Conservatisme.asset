@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   <id>k__BackingField: 1
   <name>k__BackingField: Conservatrisme
-  <icon>k__BackingField: {fileID: 0}
+  <color>k__BackingField: {r: 0, g: 0.13710785, b: 1, a: 1}
   <antagonisme>k__BackingField: {fileID: 11400000, guid: 86c7badd591bf014cbdef49a0052bdcd, type: 2}

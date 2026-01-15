@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   <id>k__BackingField: 1
   <name>k__BackingField: Ecologiste
-  <icon>k__BackingField: {fileID: 0}
+  <color>k__BackingField: {r: 0.453996, g: 0.6981132, b: 0.16135636, a: 1}
   <listMembre>k__BackingField:
   - {fileID: 7827617147883030817, guid: 39c285ad0f5d8264fb62835f0dbd7f2b, type: 3}
-  <members>k__BackingField: 6
+  <members>k__BackingField: 8
   <popularity>k__BackingField: 7
   <listPreference>k__BackingField:
   - ThemeData: {fileID: 11400000, guid: e0e510c43fa1af64bbe3171c791a04bf, type: 2}

@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   <id>k__BackingField: 4
   <name>k__BackingField: Socaliste
-  <icon>k__BackingField: {fileID: 0}
+  <color>k__BackingField: {r: 0.9150943, g: 0.3496351, b: 0.8514183, a: 1}
   <listMembre>k__BackingField:
   - {fileID: 5145777760747419255, guid: 52c0ec3e6f10dd045a4cd3db650fbf00, type: 3}
-  <members>k__BackingField: 6
+  <members>k__BackingField: 13
   <popularity>k__BackingField: 0
   <listPreference>k__BackingField:
   - ThemeData: {fileID: 11400000, guid: e0e510c43fa1af64bbe3171c791a04bf, type: 2}

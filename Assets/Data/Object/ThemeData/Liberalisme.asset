@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   <id>k__BackingField: 2
   <name>k__BackingField: Liberalisme
-  <icon>k__BackingField: {fileID: 0}
+  <color>k__BackingField: {r: 0.6792453, g: 0.6792453, b: 0.6792453, a: 1}
   <antagonisme>k__BackingField: {fileID: 11400000, guid: 8d7c6b6b438caa14697850db72727335, type: 2}

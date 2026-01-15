@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   <id>k__BackingField: 3
   <name>k__BackingField: Socialisme
-  <icon>k__BackingField: {fileID: 0}
+  <color>k__BackingField: {r: 0.8396226, g: 0.24951048, b: 0.27838308, a: 1}
   <antagonisme>k__BackingField: {fileID: 11400000, guid: 401100af6db93c34eac593e4e4699ec9, type: 2}

@@ -28,7 +28,7 @@ public class SeatManager : MonoBehaviour
         int indexPartie = 0;
         foreach (UniqueSeat seat in AN.GetComponentsInChildren<UniqueSeat>())
         {
-            if (index > listParties[indexPartie].members)
+            if (index >= listParties[indexPartie].members)
             {
                 index = 0;
                 indexPartie++;

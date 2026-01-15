@@ -7,6 +7,11 @@ public class GameManager : MonoBehaviour
     
     public List<PartieData> listParties;
     public List<PartieDataInstance> listPartiesInstance;
+    
+    [Header("Variable")]
+    public PartieDataInstance partieSelect;
+
+    public VoteData actualVote;
     void Awake()
     {
         if (!instance)
@@ -28,6 +33,6 @@ public class GameManager : MonoBehaviour
         {
             listPartiesInstance.Add(listParties[i].Instance());
         }
-        SeatManager.instance.NewAssemble(listPartiesInstance);
+        SelectPlayer.instance.AfficheAssembleSelect(listPartiesInstance);
     }
 }

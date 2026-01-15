@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   <id>k__BackingField: 0
   <name>k__BackingField: Progressisme
-  <icon>k__BackingField: {fileID: 0}
+  <color>k__BackingField: {r: 0.9150943, g: 0.83324283, b: 0.15970986, a: 1}
   <antagonisme>k__BackingField: {fileID: 11400000, guid: e0e510c43fa1af64bbe3171c791a04bf, type: 2}

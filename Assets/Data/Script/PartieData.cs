@@ -8,7 +8,8 @@ public class PartieData : ScriptableObject
     
     [field: SerializeField, Header("Information Visuelle")]public int id { get; private set; }
     [field: SerializeField]public string name { get; private set; }
-    [field: SerializeField]public Sprite icon { get; private set; }
+    [field: SerializeField]public Color color { get; private set; }
+    
     [field: SerializeField]public List<GameObject> listMembre { get; private set; }
     
     [field: SerializeField, Header("Size")] public int members { get; private set; }
@@ -27,7 +28,7 @@ public class PartieDataInstance
     [Header("Information Visuelle")]
     public int id;
     public string name;
-    public Sprite icon;
+    public Color color;
     public List<GameObject> listMembre;
     [Header("Size")]
     public int members;
@@ -38,7 +39,7 @@ public class PartieDataInstance
     {
         id = data.id;
         name = data.name;
-        icon = data.icon;
+        color = data.color;
         listMembre = new List<GameObject>(data.listMembre);
         listPreference = new List<Preference>(data.listPreference);
         members = data.members;

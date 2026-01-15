@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   <id>k__BackingField: 0
   <name>k__BackingField: Communiste
-  <icon>k__BackingField: {fileID: 0}
+  <color>k__BackingField: {r: 1, g: 0.0047169924, b: 0.0047169924, a: 1}
   <listMembre>k__BackingField:
   - {fileID: 1062872919620021170, guid: 4eba433a668efee47907f407e7d418ae, type: 3}
-  <members>k__BackingField: 3
+  <members>k__BackingField: 4
   <popularity>k__BackingField: 20
   <listPreference>k__BackingField:
   - ThemeData: {fileID: 11400000, guid: e0e510c43fa1af64bbe3171c791a04bf, type: 2}

@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   <id>k__BackingField: 3
   <name>k__BackingField: Nationnaliste
-  <icon>k__BackingField: {fileID: 0}
+  <color>k__BackingField: {r: 0.4339623, g: 0.25141704, b: 0.0102349585, a: 1}
   <listMembre>k__BackingField:
   - {fileID: 4146696369343144037, guid: f60470f31243b6d4f8d2d7b4efe13fd6, type: 3}
   <members>k__BackingField: 2

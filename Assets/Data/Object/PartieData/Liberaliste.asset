@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   <id>k__BackingField: 2
   <name>k__BackingField: Liberaliste
-  <icon>k__BackingField: {fileID: 0}
+  <color>k__BackingField: {r: 0.0041384934, g: 0.59640753, b: 0.8773585, a: 1}
   <listMembre>k__BackingField:
   - {fileID: 5795068683416381691, guid: acd3b5492804236458c172f302700235, type: 3}
-  <members>k__BackingField: 7
+  <members>k__BackingField: 14
   <popularity>k__BackingField: 0
   <listPreference>k__BackingField:
   - ThemeData: {fileID: 11400000, guid: e0e510c43fa1af64bbe3171c791a04bf, type: 2}

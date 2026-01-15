@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 
 public class VoteManager : MonoBehaviour
@@ -12,10 +13,10 @@ public class VoteManager : MonoBehaviour
     [Range(-100, 100)] public int minVote = 37;
     
     public List<VoteFinal> resulLastVote = new List<VoteFinal>();
-    
-    [Header("Vote Consequence")]
-    public 
-    
+
+    [Header("Interface")]
+    public GameObject popupVote;
+    public TMP_Text resultText;
     
     void Awake()
     {
@@ -30,26 +31,56 @@ public class VoteManager : MonoBehaviour
         }
     }
 
-    void Update()
+    void Start()
     {
-        if (Input.GetKeyDown(KeyCode.E))
-        {
-            NewVote(GameManager.instance.listPartiesInstance, listAllVote[index]);
-        }
+        popupVote.SetActive(false);
+        resultText.gameObject.SetActive(false);
+
+    }
+
+    public void PopUpVote(VoteData vote)
+    {
+        resultText.gameObject.SetActive(false);
+
+        GameManager.instance.actualVote =  vote;
+        popupVote.SetActive(true);
+        PopUpVoteManager.instance.AffichePopUp(vote);
     }
     
-    private void NewVote(List<PartieDataInstance> listActualPartie, VoteData vote)
+    public void NewVote(List<PartieDataInstance> listActualPartie, VoteData vote, VoteEnum playerVote)
     {
         resulLastVote.Clear();
         for (int i = 0; i < listActualPartie.Count; i++)
         {
-            VotePartie(listActualPartie[i], vote);
+            VotePartie(listActualPartie[i], vote, playerVote);
         }
         index++;
         SeatManager.instance.NewResultVote(resulLastVote);
+        EndVote();
     }
 
-    private void VotePartie(PartieDataInstance partie, VoteData vote)
+    private void EndVote()
+    {
+        int vote = 0;
+        int unvote = 0;
+        popupVote.SetActive(false);
+
+        for (int i = 0; i < resulLastVote.Count; i++)
+        {
+            if (resulLastVote[i].vote == VoteEnum.Vote)
+            {
+                vote += resulLastVote[i].partie.members;
+            }
+            else if (resulLastVote[i].vote == VoteEnum.UnVote)
+            {
+                unvote += resulLastVote[i].partie.members;
+            }
+        }
+        resultText.gameObject.SetActive(true);
+        resultText.text = "Vote Pour: " + vote + "       Vote Contre: " +  unvote;
+    }
+    
+    private void VotePartie(PartieDataInstance partie, VoteData vote, VoteEnum playerVote )
     {
         int chancevote = 0;
         for (int i = 0; i < vote.listTheme.Count; i++)
@@ -69,17 +100,25 @@ public class VoteManager : MonoBehaviour
         //Regarde les resultat du vote
         resulLastVote.Add(new VoteFinal());
         resulLastVote[^1].partie =  partie;
-        if (chancevote < minUnVote)
+
+        if (partie.id == GameManager.instance.partieSelect.id)
         {
-            resulLastVote[^1].vote = VoteEnum.UnVote;
-        }
-        else if (chancevote > minVote)
-        {
-            resulLastVote[^1].vote = VoteEnum.Vote;
+            resulLastVote[^1].vote = playerVote;
         }
         else
         {
-            resulLastVote[^1].vote = VoteEnum.DontVote;
+            if (chancevote < minUnVote)
+            {
+                resulLastVote[^1].vote = VoteEnum.UnVote;
+            }
+            else if (chancevote > minVote)
+            {
+                resulLastVote[^1].vote = VoteEnum.Vote;
+            }
+            else
+            {
+                resulLastVote[^1].vote = VoteEnum.DontVote;
+            }
         }
         Debug.Log("Chance de Vote " + partie.name + " " + vote.name + " " + chancevote +"% Vote Final: " +  resulLastVote[^1].vote);
     }
